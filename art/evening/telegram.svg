@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="98" viewBox="0 0 468 98">
+<title>Telegram @NEVRUSHA</title>
+<rect width="468" height="98" rx="11" fill="#292c37"/>
+<path d="M102 16V82" stroke="#4d515f"/>
+<g font-family="Consolas, monospace"><text x="125" y="34" fill="#a6c4d5" font-size="16" letter-spacing="2.8">TELEGRAM</text>
+<text x="124" y="72" fill="#f4e9d6" font-size="29" font-weight="bold">@NEVRUSHA</text></g>
+<path d="M403 62l23 -24m-21 0h21v21" stroke="#9db6c8" stroke-width="4" fill="none"/>
+<g transform="translate(18 21) scale(3)" shape-rendering="crispEdges">
+<path d="M-5 18h4v-1h3v-2h2" fill="none" stroke="#6c899f"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;1 -1;0 0;-1 1;0 0" dur="4s" repeatCount="indefinite"/>
+<path fill="#f6e9d3" d="M1 9h2V8h2V7h2V6h2V5h2V4h2V3h2V2h2V1h3v4h-1v4h-1v4h-1v4h-2v-1h-2v-2h-2v-1H9v2H8v1H7v-5H3v-1H1z"/>
+<path fill="#8cafc6" d="M7 11h2v-1h1V9h1V8h1V7h1V6h2V5h1V4h2v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v2H9v2H8v1H7z"/>
+</g></g>
+</svg>

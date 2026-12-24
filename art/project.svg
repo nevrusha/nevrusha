@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284"><title>ПРОЕКТЫ · ~/repositories</title><defs><clipPath id="page"><rect width="960" height="284" rx="11"/></clipPath></defs><g clip-path="url(#page)"><rect width="960" height="284" fill="#f5eee0"/><g fill="#39363a" font-family="Consolas,monospace"><text x="27" y="44" font-family="Georgia,serif" font-style="italic" font-size="36">02</text><path d="M84 42l14 -23m-5 23 14 -23" stroke="#c49a5c" stroke-width="3"/><text x="127" y="38" font-weight="bold" letter-spacing="3" font-size="18">ПРОЕКТЫ</text><path d="M280 32H738" stroke="#bbb1a1"/><text x="930" y="38" text-anchor="end" fill="#69616a" font-size="16">~/repositories</text></g><g font-family="Consolas,monospace" fill="#38363c">
+<text x="30" y="121" font-weight="bold" font-size="40" letter-spacing="-1">PERIOD DOUBLING</text>
+<text x="30" y="161" font-size="19">«КОНТУР» строит коридор на экране старого ПК.</text>
+<text x="30" y="190" font-size="19">Когда загорается свет, в него можно войти.</text>
+<text x="30" y="242" fill="#4b6170" font-size="17">Хоррор  ·  Godot 4.7  ·  GDScript  ·  Win64</text>
+</g>
+<g transform="translate(641 69) scale(2)" shape-rendering="crispEdges">
+<path d="M0 93h145v4H0z" fill="#d4c8b5"/><path fill="#5a5354" d="M26 3h100v73H26zM50 76h52v6H50zM20 82h111v11H20z"/>
+<path fill="#b7a992" d="M23 0h101v74H23zM18 80h111v11H18z"/><path fill="#e2d7be" d="M23 0h94v72H23zM18 80h104v10H18z"/>
+<path fill="#897f76" d="M27 4h86v59H27zM29 66h24v2H29zM24 84h27v2H24zM89 84h27v2H89z"/>
+<rect x="30" y="7" width="80" height="54" rx="4" fill="#203536"/>
+<path d="M31 8L60 26h20l29 -18M31 60L60 45h20l29 15M60 26v19m20 0V26M31 35h29m20 0h29M41 14v40m58 -40v40M50 20v30m40 -30v30M66 45v-14h8v14" stroke="#87b6a6" stroke-width=".8" fill="none"/>
+<path d="M63 11h14l-2 3H65zM68 20h5v2h-5z" fill="#ffe3a5"/>
+<path d="M32 15h76" stroke="#e7efc4" opacity=".28"><animateTransform attributeName="transform" type="translate" values="0 -5;0 43" dur="4s" repeatCount="indefinite"/></path>
+<path d="M102 66h6v3h-6z" fill="#b57440"/><path fill="#f6ca7b" d="M103 66h4v2h-4z"/>
+<path fill="#534e50" d="M2 89h69l6 10H0z"/><path fill="#bbae99" d="M3 88h67l5 8H1z"/><path stroke="#696268" stroke-width="2" stroke-dasharray="3 1" d="M6 90h61M5 93h64"/>
+</g></g></svg>

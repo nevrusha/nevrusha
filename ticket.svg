@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="166" viewBox="0 0 1000 166">
+<title>Билет на последнюю электричку. Код ASCII 77 69 79 87</title>
+<path d="M12 0H988Q1000 0 1000 12V71a12 12 0 0 0 0 24V154Q1000 166 988 166H12Q0 166 0 154V95a12 12 0 0 0 0-24V12Q0 0 12 0" fill="#f5eee0"/>
+<path d="M685 0V166" stroke="#a19888" stroke-width="2" stroke-dasharray="6 6"/>
+<g font-family="Consolas, monospace" fill="#38363a">
+<g font-size="16" letter-spacing="2"><text x="37" y="36">N 01   /   LAST TRAIN</text><text x="638" y="36" text-anchor="end">23:59</text></g>
+<g font-size="46" font-weight="bold"><text x="35" y="98">localhost</text><text x="635" y="98" text-anchor="end">home</text></g>
+<path d="M339 83h149m-16 -12 16 12 -16 12" stroke="#af8149" fill="none" stroke-width="4"/>
+<text x="38" y="140" font-size="18" fill="#655c58">127.0.0.1</text><text x="638" y="140" font-size="18" text-anchor="end">~/</text>
+<path d="M733 49v59h1V49zM736 49v50h1V49zM739 49v50h1V49zM742 49v59h1V49zM745 49v50h2V49zM748 49v50h2V49zM751 49v59h2V49zM754 49v50h1V49zM757 49v50h1V49zM760 49v59h1V49zM763 49v50h1V49zM766 49v50h2V49zM769 49v59h2V49zM772 49v50h2V49zM775 49v50h1V49zM778 49v59h1V49zM781 49v50h1V49zM784 49v50h1V49zM787 49v59h2V49zM790 49v50h2V49zM793 49v50h2V49zM796 49v59h1V49zM799 49v50h1V49zM802 49v50h1V49zM805 49v59h1V49zM808 49v50h2V49zM811 49v50h2V49zM814 49v59h2V49zM817 49v50h1V49zM820 49v50h1V49zM823 49v59h1V49zM826 49v50h1V49zM829 49v50h2V49zM832 49v59h2V49zM835 49v50h2V49zM838 49v50h1V49zM841 49v59h1V49zM844 49v50h1V49zM847 49v50h1V49zM850 49v59h2V49zM853 49v50h2V49zM856 49v50h2V49zM859 49v59h1V49zM862 49v50h1V49zM865 49v50h1V49zM868 49v59h1V49zM871 49v50h2V49zM874 49v50h2V49zM877 49v59h2V49zM880 49v50h1V49zM883 49v50h1V49zM886 49v59h1V49zM889 49v50h1V49zM892 49v50h2V49zM895 49v59h2V49zM898 49v50h2V49zM901 49v50h1V49zM904 49v59h1V49zM907 49v50h1V49zM910 49v50h1V49zM913 49v59h2V49zM916 49v50h2V49zM919 49v50h2V49zM922 49v59h1V49zM925 49v50h1V49z"/><text x="831" y="135" text-anchor="middle" font-size="23" letter-spacing="4">77 69 79 87</text></g></svg>

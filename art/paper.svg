@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438"><title>АКТИВНОСТЬ · ~/github</title><defs><clipPath id="page"><rect width="960" height="438" rx="11"/></clipPath></defs><g clip-path="url(#page)"><rect width="960" height="438" fill="#f5eee0"/><g fill="#39363a" font-family="Consolas,monospace"><text x="27" y="44" font-family="Georgia,serif" font-style="italic" font-size="36">03</text><path d="M84 42l14 -23m-5 23 14 -23" stroke="#c49a5c" stroke-width="3"/><text x="127" y="38" font-weight="bold" letter-spacing="3" font-size="18">АКТИВНОСТЬ</text><path d="M302 32H738" stroke="#bbb1a1"/><text x="930" y="38" text-anchor="end" fill="#69616a" font-size="16">~/github</text></g><g transform="translate(650 3) scale(1.4)" fill="#37343d" shape-rendering="crispEdges">
+<path d="M0 21v-7h2v-4h3V2h2v2h2v2h6V4h2V2h2v9h-2v3h2v7zM18 19h6v-2h3v-6h-3V9h4v2h2v7h-3v3h-9z"/>
+<path fill="#ffce85" d="M8 8h2v2H8zM14 8h2v2h-2z"><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.96;1" dur="4s" calcMode="discrete" repeatCount="indefinite"/></path>
+<path fill="#b97549" d="M6 13h11v2H6z"/></g>
+<g font-family="Consolas, monospace" fill="#39363a">
+<text x="30" y="89" font-size="16" fill="#635a53" letter-spacing="1.4">ВКЛАДЫ · 12 НЕДЕЛЬ</text>
+<text x="923" y="89" text-anchor="end" font-size="16" fill="#635a53" letter-spacing="1.4">ЗА ПОСЛЕДНИЙ ГОД</text>
+<path d="M524 76V234M30 256H930" stroke="#c2b7a5"/>
+<path d="M30 124H486M30 162H486" stroke="#d5cbba" stroke-dasharray="4 6"/>
+<path d="M30 200H486" stroke="#9e958b"/>
+<text x="30" y="227" font-size="15" fill="#635a53">11 недель назад</text><text x="485" y="227" font-size="15" text-anchor="end" fill="#635a53">сейчас</text>
+<!--DATA--></g><!--GRID--></g></svg>

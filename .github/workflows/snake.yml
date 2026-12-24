@@ -1,0 +1,77 @@
+name: Contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    paths:
+      - '.github/workflows/snake.yml'
+      - 'art/sky.svg'
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#ffce88&color_dots=#363b48,#566474,#8293a2,#a6b9c6,#d6e2e8
+      - name: Summarize the same contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='query($login:String!) { user(login:$login) { contributionsCollection { totalCommitContributions totalPullRequestContributions totalIssueContributions contributionCalendar { totalContributions weeks { contributionDays { contributionCount } } } } } }' -f login="$GITHUB_REPOSITORY_OWNER" > calendar.json
+          gh api "repos/$GITHUB_REPOSITORY/contents/art/sky.svg?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > sky.svg
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          
+          calendar = json.loads(Path("calendar.json").read_text())["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+          days = [d["contributionCount"] for week in calendar["weeks"] for d in week["contributionDays"]]
+          active = sum(n > 0 for n in days)
+          best = run = 0
+          for n in days:
+              run = run + 1 if n else 0
+              best = max(best, run)
+          
+          stats = json.loads(Path("calendar.json").read_text())["data"]["user"]["contributionsCollection"]
+          commits = stats["totalCommitContributions"]
+          from pathlib import Path
+          digits = ["7555557","2622227","7117447","7117117","5557111","7447117","7447557","7112222","7557557","7557117"]
+          def number(x,value):
+              chars=str(value)
+              size=min(2.55,79/(4*len(chars)))
+              d=""
+              for i,ch in enumerate(chars):
+                  for y,row in enumerate(digits[int(ch)]):
+                      for j in range(3):
+                          if int(row)&(4>>j):
+                              d+=f"M{i*4+j} {y}h1v1h-1Z"
+              left=x-(4*len(chars)-1)*size/2
+              return f'<path transform="translate({left} 20) scale({size})" fill="#ffda9d" d="{d}"/>'
+          art=Path('sky.svg').read_text()
+          for key,x,n in [('COMMITS',113,commits),('DAYS',220,active),('BEST',327,best)]:
+              art=art.replace('<!--'+key+'-->',number(x,n))
+          snake=Path('dist/snake.svg').read_text()
+          body=snake[snake.index('<style>'):snake.rindex('</svg>')].replace('.u{','.u{display:none;')
+          art=art.replace('<!--SNAKE-->','<g transform="translate(8 102) scale(.5)">'+body+'</g>')
+          Path('dist/dusk.svg').write_text(art)
+          Path('dist/city.svg').write_text(art)
+          Path('dist/paper.svg').write_text(art)
+          PY
+      - name: Publish SVGs on the output branch
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -s snake.svg && test -s dusk.svg || exit 1
+          git init -b output
+          git add snake.svg dusk.svg city.svg paper.svg
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh contribution snake"
+          gh auth setup-git
+          git push --force "https://github.com/$GITHUB_REPOSITORY.git" HEAD:output
