@@ -5,7 +5,7 @@
 <text x="30" y="208" font-size="19">в коридор, который программа строит на экране.</text>
 <text x="30" y="245" fill="#abc2d3" font-size="17">Godot 4.7  ·  GDScript  ·  Windows x64</text>
 <path d="M30 270H930" stroke="#525865"/>
-<text x="30" y="305" fill="#c5cbd5" font-size="18">Другие проекты добавлю позже.</text></g>
+<text x="30" y="305" fill="#c5cbd5" font-size="18">Открыть репозиторий ↗</text></g>
 <g transform="translate(641 69) scale(2)" shape-rendering="crispEdges">
 <path d="M0 93h145v4H0z" fill="#d4c8b5"/><path fill="#5a5354" d="M26 3h100v73H26zM50 76h52v6H50zM20 82h111v11H20z"/>
 <path fill="#b7a992" d="M23 0h101v74H23zM18 80h111v11H18z"/><path fill="#e2d7be" d="M23 0h94v72H23zM18 80h104v10H18z"/>
